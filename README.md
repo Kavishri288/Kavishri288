@@ -5,7 +5,21 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=B19CD9&center=true&vCenter=true&width=600&lines=Aspiring+Software+Developer;Java+%7C+SQL+%7C+Web+Development;Passionate+Learner;Turning+Ideas+Into+Reality"/>
 
 </div>
+<div align="center">
 
+<a href="https://www.linkedin.com/in/kavishri-a-n-s-1859a0293">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://github.com/Kavishri288/personal-portfolio">
+<img src="https://img.shields.io/badge/Portfolio-9370DB?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+
+<a href="https://github.com/Kavishri288">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
 ## 💜 About Me
 
 - 🎓 Final-year B.Tech Information Technology student
